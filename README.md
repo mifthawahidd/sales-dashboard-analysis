@@ -1,22 +1,66 @@
-# Sales Dashboard Analysis
+# # 📊 Sales Dashboard Analysis
 
-## Objective
-Analyze sales performance and identify business insights.
+## Project Overview
+This project analyzes sales performance using SQL, Python, and Tableau to identify business trends, top-performing products, and sales opportunities.
+
+---
+
+## Objectives
+- Analyze sales performance
+- Identify top-selling products
+- Evaluate regional performance
+- Build an interactive Tableau dashboard
+- Generate business insights
+
+---
 
 ## Tools
-- SQL
 - Python
+- SQL
 - Tableau
+- Microsoft Excel
+
+---
 
 ## Dataset
-Superstore Dataset
+Sample Superstore Dataset
 
-## Dashboard
-(Add screenshot here)
+---
+
+## Project Structure
+
+sales-dashboard-analysis/
+
+├── dataset/
+
+├── sql/
+
+├── python/
+
+├── tableau/
+
+├── images/
+
+└── report/
+
+---
+
+## Dashboard Preview
+
+*Coming Soon*
+
+---
 
 ## Business Insights
-- Technology generated the highest profit.
-- West region showed the highest sales growth.
+
+*Coming Soon*
+
+---
 
 ## Author
-Miftha Wahiddianty# sales-dashboard-analysis
+
+**Miftha Wahiddianty**
+
+Master of Computer Science
+
+Data Analyst | Machine Learning Enthusiast
